@@ -42,42 +42,73 @@ $userName = "Admin Phòng Khám";
           </a>
         </li>
 
-        <li class="nav-item">
-          <a class="nav-link" href="/user/index.php">
-            <i class="fa-solid fa-users"></i> Tài khoản
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="bacSiDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fa-solid fa-user me-1"></i> Tài khoản
           </a>
+          <ul class="dropdown-menu" aria-labelledby="bacSiDropdown">            
+            <li>
+              <a class="dropdown-item" href="/modules/nhan-vien-y-te/index.php">
+                <i class="fa-solid fa-user-nurse me-2"></i> Nhân viên
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="/modules/bac-si/index.php">
+                <i class="fa-solid fa-user-doctor me-2"></i> bác sĩ
+              </a>
+            </li>
+          </ul>
         </li>
 
         <li class="nav-item">
-          <a class="nav-link" href="/doctor/index.php">
-            <i class="fa-solid fa-user-doctor"></i> Bác sĩ
-          </a>
-        </li>
-
-        <li class="nav-item">
-          <a class="nav-link" href="/department/index.php">
+          <a class="nav-link" href="/modules/khoa/index.php">
             <i class="fa-solid fa-building"></i> Khoa
           </a>
         </li>
 
-        <li class="nav-item">
-          <a class="nav-link" href="/patient/index.php">
-            <i class="fa-solid fa-user-injured"></i> Bệnh nhân
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle" href="#" id="benhNhanDropdown" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fa-solid fa-user-injured me-1"></i> Bệnh nhân
           </a>
+          <ul class="dropdown-menu" aria-labelledby="benhNhanDropdown">
+            <li>
+              <a class="dropdown-item" href="/modules/benh-nhan/index.php">
+                <i class="fa-solid fa-users me-2"></i> Bệnh nhân
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="/modules/ho-so-benh-an/index.php">
+                <i class="fa-solid fa-file-medical me-2"></i> Hồ sơ bệnh án
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="/modules/tien-trinh-dieu-tri/index.php">
+                <i class="fa-solid fa-file-medical me-2"></i> Tiến trình điều trị
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="/modules/thong-tin-xet-nghiem/index.php">
+                <i class="fa-solid fa-vials me-2"></i> Thông tin xét nghiệm
+              </a>
+            </li>
+            <li>
+              <a class="dropdown-item" href="/modules/nguoi-than-benh-nhan/index.php">
+                <i class="fa-solid fa-people-roof me-2"></i> Người thân
+              </a>
+            </li>
+          </ul>
         </li>
 
         <li class="nav-item">
-          <a class="nav-link" href="/appointment/index.php">
+          <a class="nav-link" href="/modules/lich-hen/index.php">
             <i class="fa-solid fa-calendar-check"></i> Lịch hẹn
           </a>
         </li>
 
         <li class="nav-item">
-          <a class="nav-link" href="/medicine/index.php">
+          <a class="nav-link" href="/modules/thuoc/index.php">
             <i class="fa-solid fa-pills"></i> Thuốc
           </a>
-        </li>
-
       </ul>
 
       <!-- Dropdown người dùng -->
